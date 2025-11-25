@@ -1,0 +1,29 @@
+.colorprincipal{
+    background-color: #ffa4d9;
+}
+
+.btn-primary{
+    background-color: #ffa4d9;
+    border-color: #ddf1d8;
+}
+
+.btn-primary:hover{
+    background-color: #ffa4d9 ;
+    border-color: #ebeee7;
+}
+
+.fondo{
+    background-image: url(./img/maquillaje.webp);
+    background-position: top center;
+    background-size: cover;
+    padding: 25%;
+    background-attachment: fixed;
+}
+
+.fondo3{
+    background-image: url(./img/fondo3.jpg);
+    background-position: top center;
+    background-size: cover;
+    padding: 25%;
+    background-attachment: fixed;
+}
